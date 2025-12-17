@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Step 3 – Customer Information</h2>
+
+<p>
+NRIC must be 12 digits.<br/>
+Date of Birth and Gender will be derived automatically.
+</p>
+
+<form th:action="@{/summary}" method="post" th:object="${insuranceRequest}">
+    Full Name: <input th:field="*{fullName}"/><br/><br/>
+    NRIC: <input th:field="*{nric}"/><br/><br/>
+    Email: <input th:field="*{email}"/><br/><br/>
+    Mobile: <input th:field="*{mobile}" placeholder="01XXXXXXXX"/><br/><br/>
+    Address Line 1: <input th:field="*{address1}"/><br/><br/>
+    Address Line 2: <input th:field="*{address2}"/><br/><br/>
+    Post Code: <input th:field="*{postCode}" placeholder="5 digits"/><br/><br/>
+
+    <button type="submit">Review Summary</button>
+</form>
+
+</body>
+</html>
+

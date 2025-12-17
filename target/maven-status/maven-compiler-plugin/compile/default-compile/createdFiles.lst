@@ -1,0 +1,15 @@
+com\growthops\insurancesys\repository\CustomerRepository.class
+com\growthops\insurancesys\util\PriceCalculator$1.class
+com\growthops\insurancesys\InsuranceApplication.class
+com\growthops\insurancesys\util\NricUtil.class
+com\growthops\insurancesys\util\PriceCalculator.class
+com\growthops\insurancesys\dto\InsuranceRequest.class
+com\growthops\insurancesys\controller\InsuranceController.class
+com\growthops\insurancesys\service\InsuranceService.class
+com\growthops\insurancesys\models\enums\TravelArea.class
+com\growthops\insurancesys\models\Policy.class
+com\growthops\insurancesys\models\enums\CoverageType.class
+com\growthops\insurancesys\models\Customer.class
+com\growthops\insurancesys\models\enums\PlanType.class
+com\growthops\insurancesys\repository\PolicyRepository.class
+com\growthops\insurancesys\resources\JakartaEE11Resource.class

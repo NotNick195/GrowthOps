@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Step 2 – Choose Plan</h2>
+
+<h4>Plan Comparison</h4>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Plan</th>
+        <th>Single Trip (per day)</th>
+        <th>Annual Coverage</th>
+    </tr>
+    <tr>
+        <td>Plan A</td>
+        <td>
+            Area 1: RM10<br/>
+            Area 2: RM15<br/>
+            Area 3: RM20<br/>
+            Area 4: RM5
+        </td>
+        <td>
+            Area 1: RM100<br/>
+            Area 2: RM150<br/>
+            Area 3: RM200
+        </td>
+    </tr>
+    <tr>
+        <td>Plan B</td>
+        <td>
+            Area 1: RM20<br/>
+            Area 2: RM30<br/>
+            Area 3: RM40<br/>
+            Area 4: RM10
+        </td>
+        <td>
+            Area 1: RM150<br/>
+            Area 2: RM200<br/>
+            Area 3: RM250
+        </td>
+    </tr>
+</table>
+
+<br/>
+
+<form th:action="@{/page3}" method="post" th:object="${insuranceRequest}">
+    <input type="radio" th:field="*{planType}" value="PLAN_A"/> Plan A<br/>
+    <input type="radio" th:field="*{planType}" value="PLAN_B"/> Plan B<br/><br/>
+
+    <button type="submit">Next</button>
+</form>
+
+</body>
+</html>

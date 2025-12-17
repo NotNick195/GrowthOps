@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Summary</h2>
+
+<h4>Policy Details</h4>
+<ul>
+    <li>Coverage: <b th:text="${policy.coverageType}"></b></li>
+    <li>Area: <b th:text="${policy.travelArea}"></b></li>
+    <li>Plan: <b th:text="${policy.planType}"></b></li>
+    <li>Start Date: <b th:text="${policy.startDate}"></b></li>
+    <li>End Date: <b th:text="${policy.endDate}"></b></li>
+</ul>
+
+<h4>Customer</h4>
+<ul>
+    <li>Name: <span th:text="${insuranceRequest.fullName}"></span></li>
+    <li>NRIC: <span th:text="${insuranceRequest.nric}"></span></li>
+    <li>Email: <span th:text="${insuranceRequest.email}"></span></li>
+</ul>
+
+<h3>Total Price: RM <span th:text="${policy.price}"></span></h3>
+
+<form th:action="@{/api/insurance}" method="post">
+    <button type="submit">Confirm & Purchase</button>
+</form>
+
+</body>
+</html>
+

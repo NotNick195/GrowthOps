@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Step 1 – Travel Details</h2>
+
+<h4>Coverage Type</h4>
+<ul>
+    <li><b>Single Trip</b> – Covers one trip only (max 180 days)</li>
+    <li><b>Annual Coverage</b> – Covers multiple trips for 1 year</li>
+</ul>
+
+<h4>Area of Travel</h4>
+<ul>
+    <li><b>Area 1</b>: Asia-Pacific countries (Singapore, Japan, Korea, etc.)</li>
+    <li><b>Area 2</b>: Europe + Area 1</li>
+    <li><b>Area 3</b>: Worldwide (excluding restricted countries)</li>
+    <li><b>Area 4</b>: Malaysia only (Peninsular ↔ East Malaysia)</li>
+</ul>
+
+<p><b>Note:</b> Area 4 is not applicable for Annual Coverage.</p>
+
+<form th:action="@{/page2}" method="post" th:object="${insuranceRequest}">
+    Coverage:
+    <select th:field="*{coverageType}">
+        <option value="SINGLE_TRIP">Single Trip</option>
+        <option value="ANNUAL">Annual Coverage</option>
+    </select><br/><br/>
+
+    Area:
+    <select th:field="*{travelArea}">
+        <option value="AREA_1">Area 1</option>
+        <option value="AREA_2">Area 2</option>
+        <option value="AREA_3">Area 3</option>
+        <option value="AREA_4">Area 4 (Malaysia)</option>
+    </select><br/><br/>
+
+    Start Date:
+    <input type="date" th:field="*{startDate}" /><br/><br/>
+
+    <button type="submit">Next</button>
+</form>
+
+</body>
+</html>
+
